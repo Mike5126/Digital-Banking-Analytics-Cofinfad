@@ -1,0 +1,9 @@
+data/
+.venv/
+__pycache__/
+*.part
+*.db
+.env
+.ipynb_checkpoints/
+.vscode/
+*.zip

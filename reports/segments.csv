@@ -1,0 +1,5 @@
+segment,customers,median_days,median_tx,volume
+Frequent with a gap,2911,22.0,30.0,352510592400
+High volume,9027,13.0,17.0,1413478874400
+Other,24147,17.0,13.0,620056729350
+Recent and frequent,12638,3.0,58.0,10158803372550

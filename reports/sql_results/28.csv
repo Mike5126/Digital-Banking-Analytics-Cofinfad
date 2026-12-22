@@ -1,0 +1,11 @@
+﻿product_a,product_b,n
+credit_card,savings_account,25651
+investment_account,savings_account,17506
+credit_card,investment_account,14180
+personal_loan,savings_account,13010
+credit_card,personal_loan,10575
+insurance_product,savings_account,8710
+investment_account,personal_loan,7302
+credit_card,insurance_product,7075
+insurance_product,investment_account,4860
+insurance_product,personal_loan,3560

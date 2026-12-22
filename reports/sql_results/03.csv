@@ -1,0 +1,5 @@
+﻿type,repeated_rows
+Deposit,5
+Payment,34
+Transfer,55
+Withdrawal,8

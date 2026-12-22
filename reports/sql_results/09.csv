@@ -1,0 +1,141 @@
+﻿occupation,income_bracket,n
+Accountant,Medium,539
+Accountant,Low,390
+Accountant,High,381
+Accountant,Very High,69
+Architect,Medium,555
+Architect,Low,445
+Architect,High,318
+Architect,Very High,64
+Artist,Medium,556
+Artist,Low,392
+Artist,High,345
+Artist,Very High,61
+Bank Teller,Medium,567
+Bank Teller,Low,398
+Bank Teller,High,376
+Bank Teller,Very High,59
+Cashier,Medium,570
+Cashier,Low,414
+Cashier,High,318
+Cashier,Very High,80
+Chef,Medium,567
+Chef,Low,448
+Chef,High,330
+Chef,Very High,76
+Cleaner,Medium,531
+Cleaner,Low,422
+Cleaner,High,334
+Cleaner,Very High,67
+Construction Worker,Medium,521
+Construction Worker,Low,427
+Construction Worker,High,350
+Construction Worker,Very High,80
+Dentist,Medium,558
+Dentist,Low,451
+Dentist,High,356
+Dentist,Very High,80
+Designer,Medium,561
+Designer,Low,454
+Designer,High,350
+Designer,Very High,68
+Doctor,Medium,544
+Doctor,Low,393
+Doctor,High,371
+Doctor,Very High,70
+Driver,Medium,578
+Driver,Low,395
+Driver,High,356
+Driver,Very High,76
+Electrician,Medium,533
+Electrician,Low,396
+Electrician,High,355
+Electrician,Very High,86
+Engineer,Medium,575
+Engineer,Low,431
+Engineer,High,350
+Engineer,Very High,65
+Farmer,Medium,574
+Farmer,Low,421
+Farmer,High,338
+Farmer,Very High,69
+Firefighter,Medium,592
+Firefighter,Low,402
+Firefighter,High,367
+Firefighter,Very High,60
+Hairdresser,Medium,544
+Hairdresser,Low,447
+Hairdresser,High,391
+Hairdresser,Very High,74
+Insurance Agent,Medium,526
+Insurance Agent,Low,438
+Insurance Agent,High,324
+Insurance Agent,Very High,67
+Journalist,Medium,570
+Journalist,Low,383
+Journalist,High,361
+Journalist,Very High,64
+Lawyer,Medium,557
+Lawyer,Low,422
+Lawyer,High,331
+Lawyer,Very High,81
+Manager,Medium,547
+Manager,Low,407
+Manager,High,345
+Manager,Very High,68
+Mechanic,Medium,568
+Mechanic,Low,446
+Mechanic,High,355
+Mechanic,Very High,62
+Musician,Medium,524
+Musician,Low,392
+Musician,High,355
+Musician,Very High,58
+Nurse,Medium,541
+Nurse,Low,429
+Nurse,High,343
+Nurse,Very High,72
+Pharmacist,Medium,516
+Pharmacist,Low,413
+Pharmacist,High,373
+Pharmacist,Very High,72
+Plumber,Medium,550
+Plumber,Low,452
+Plumber,High,334
+Plumber,Very High,63
+Police Officer,Medium,599
+Police Officer,Low,391
+Police Officer,High,369
+Police Officer,Very High,74
+Programmer,Medium,577
+Programmer,Low,406
+Programmer,High,312
+Programmer,Very High,82
+Psychologist,Medium,556
+Psychologist,Low,430
+Psychologist,High,334
+Psychologist,Very High,61
+Real Estate Agent,Medium,593
+Real Estate Agent,Low,417
+Real Estate Agent,High,347
+Real Estate Agent,Very High,70
+Salesperson,Medium,555
+Salesperson,Low,406
+Salesperson,High,329
+Salesperson,Very High,56
+Security Guard,Medium,551
+Security Guard,Low,400
+Security Guard,High,349
+Security Guard,Very High,74
+Teacher,Medium,558
+Teacher,Low,406
+Teacher,High,344
+Teacher,Very High,68
+Veterinarian,Medium,559
+Veterinarian,Low,416
+Veterinarian,High,359
+Veterinarian,Very High,72
+Waiter,Medium,577
+Waiter,Low,437
+Waiter,High,330
+Waiter,Very High,69
