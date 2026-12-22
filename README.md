@@ -47,8 +47,3 @@ python -m unittest discover -s tests -v
 
 The pipeline processes 3,159,157 rows in memory. Allow several minutes and space for a temporary SQLite database. The SQL runner exports Q01–Q45 to matching numbered CSVs. The dashboard commentary applies to v1 only.
 
-## Scope and attribution
-
-This educational case study uses an anonymized sample of 48,723 customers from one Colombian fintech, January 4–December 29, 2023. January and December have partial coverage. Transaction activity is a proxy for engagement. The data cannot establish account closure, revenue or incremental campaign impact.
-
-Luis Eduardo Muñoz Guerrero, Yony Fernando Ceballos and Luis David Trejos Rojas (2025), [COFINFAD, Mendeley Data v1](https://doi.org/10.17632/mhb4zn3258.1), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Author mirror](https://huggingface.co/datasets/luisdavidtrejosrojas/cofinfad). Derived tables, segmentation, validation and visualizations were prepared for this analysis. Code and documentation were developed with AI assistance.
