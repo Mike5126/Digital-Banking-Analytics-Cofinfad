@@ -25,23 +25,6 @@ Frequent means more than 19 transactions by October 31 for this cutoff. The seco
 - **Concentration.** The highest-volume 4,873 customers accounted for 77.49% of gross value. Track medians alongside totals to avoid treating a large account as typical. [Q18](reports/sql_results/18.csv)
 - **Product research.** 12,808 savings account holders had no credit card. This defines a research audience. Credit eligibility and marketing consent are unknown. [Q29](reports/sql_results/29.csv)
 - **Monthly retention.** Of 39,434 October transactors, 32,235 also transacted in November (81.74%). This denominator excludes earlier customers who skipped October. [Q31](reports/sql_results/31.csv)
-
-## Reproduce
-
-Python 3.11 · pandas · SQLite · Matplotlib. For a quick check, run the tests against the committed CSVs with the Python standard library.
-
-~~~sh
-python -m unittest discover -s tests -v
-~~~
-
-For the full build, use a clean Python 3.11 environment at the repository root. The first command below installs dependencies. The download script validates the two source files against the publisher's SHA-256 metadata. If the mirror is unavailable, extract both CSVs from Mendeley into data/raw/ and rerun the script.
-
-~~~sh
-python -m pip install -r requirements.txt
-python scripts/download.py
-python scripts/prepare.py
-python scripts/practice_sql.py
-python scripts/render.py
 python -m unittest discover -s tests -v
 ~~~
 
